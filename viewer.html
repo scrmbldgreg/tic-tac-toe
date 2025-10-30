@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tic Tac Toe - Viewer</title>
+  <script type="module" src="viewer.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="flex flex-col items-center justify-center h-screen bg-gray-900 text-white">
+  <h1 class="text-3xl font-bold mb-4">Tic Tac Toe Viewer</h1>
+
+  <div id="setup" class="mb-4">
+    <input id="lobbyId" placeholder="Enter lobby ID" class="text-black p-2 rounded">
+    <button id="viewLobby" class="bg-blue-500 px-3 py-1 rounded m-1">View Lobby</button>
+  </div>
+
+  <div id="viewer" class="hidden flex flex-col items-center">
+    <h2 id="lobbyName" class="mb-2 text-lg"></h2>
+    <p id="playerList" class="mb-2 text-sm text-gray-300"></p>
+    <p id="turnText" class="mb-2 text-lg"></p>
+    <div id="board" class="grid grid-cols-3 gap-2"></div>
+  </div>
+</body>
+</html>

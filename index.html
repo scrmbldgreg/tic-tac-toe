@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tic Tac Toe</title>
+  <script type="module" src="script.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="flex flex-col items-center justify-center h-screen bg-gray-900 text-white">
+  <h1 class="text-3xl font-bold mb-4">Tic Tac Toe</h1>
+  
+  <div id="lobby-setup" class="mb-4">
+    <input id="lobbyId" placeholder="Enter or create lobby ID" class="text-black p-2 rounded">
+    <button id="createLobby" class="bg-blue-500 px-3 py-1 rounded m-1">Create</button>
+    <button id="joinLobby" class="bg-green-500 px-3 py-1 rounded m-1">Join</button>
+  </div>
+
+  <div id="game" class="hidden flex flex-col items-center">
+    <h2 id="turnText" class="mb-2 text-lg"></h2>
+    <div id="board" class="grid grid-cols-3 gap-2"></div>
+    <button id="newGameBtn" class="hidden bg-purple-500 px-3 py-1 rounded mt-4">New Game</button>
+    <p id="shareLink" class="mt-4 text-sm text-gray-400"></p>
+  </div>
+</body>
+</html>
